@@ -5,6 +5,7 @@ Tener instalado Java JDK 8+.
 Clonar el repositorio:
 
 git clone https://github.com/guscaol/EVIDENCIACOMJAVA.git
+
 cd EVIDENCIACOMJAVA
 
 # Ejecución en IntelliJ
