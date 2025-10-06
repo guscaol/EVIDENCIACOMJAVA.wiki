@@ -4,8 +4,8 @@ Tener instalado Java JDK 8+.
 
 Clonar el repositorio:
 
-git clone https://github.com/usuario/clinic-lite-db.git
-cd clinic-lite-db
+git clone https://github.com/guscaol/EVIDENCIACOMJAVA.git
+cd EVIDENCIACOMJAVA
 
 # Ejecución en IntelliJ
 
@@ -29,9 +29,8 @@ java -cp out App
 
 # Crear archivo de manifiesto
 echo Main-Class: App > MANIFEST.MF
+jar cfm clinica.jar MANIFEST.MF -C out .
 
-# Empaquetar JAR
-jar cfm clinic-lite-db.jar MANIFEST.MF -C out .
+## EJECUTA
 
-# Ejecutar JAR
-java -jar clinic-lite-db.jar
+java -jar clinica.jar
