@@ -1,7 +1,7 @@
 # Diagrama de flujo
 
 
-(Sube la imagen del diagrama al repo y pon el link aquí)
+https://github.com/guscaol/EVIDENCIACOMJAVA/blob/master/diagrama_flujo_cita.png
 
 ## Clases incluidas
 
